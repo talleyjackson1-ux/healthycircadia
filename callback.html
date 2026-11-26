@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Circadia · connecting</title><meta name="robots" content="noindex">
+<style>:root{color-scheme:dark}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1020;color:#e8e6df;font:16px/1.5 system-ui,sans-serif;padding:16px}main{max-width:440px;text-align:center}a{color:#f2c14e}</style></head>
+<body><main><h1 style="font-weight:400">Handing you back to Circadia…</h1>
+<p id="m">This page passes your Whoop sign-in to the Circadia app on this computer.</p></main>
+<script>
+// Whoop redirects here (https). Forward code+state to the Circadia desktop app's local listener.
+// Nothing is stored or sent anywhere else.
+(function(){var q=location.search||"";var to="http://localhost:47615/callback"+q;
+if(!/[?&](code|error)=/.test(q)){document.getElementById("m").textContent="Nothing to hand over. Start Connect from the Circadia app.";return;}
+document.getElementById("m").innerHTML='If nothing happens, make sure the Circadia app is open with Connect started, then <a href="'+to.replace(/"/g,"&quot;")+'">click here</a>.';
+location.replace(to);})();
+</script></body></html>
